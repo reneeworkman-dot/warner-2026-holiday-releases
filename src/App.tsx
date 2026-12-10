@@ -27,6 +27,9 @@ const comingKeys: Array<[string, string]> = [
   ['Morgan Wade', '“Christmas List”'],
   ['Tyler Braden', '“A Lot Like Christmas”'],
   ['Hailey Hutcheson', '“Bells of Christmas Eve”'],
+  ['Alex Isley', 'My Favorite Things'],
+  ['OTP.C4', 'Christmas in Compton'],
+  ['Boyz II Men', '“Peace On Earth (I Heard The Bells On Christmas Day)” & “Wrapped Up With Me”'],
 ];
 
 const endlessKeys: Array<[string, string]> = [
