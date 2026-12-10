@@ -27,6 +27,9 @@ export const newReleases: Release[] = [
   { artist: "Slater Nalley", title: "January (with The Castellows)", format: "Single", genre: "Holiday", date: "December TBD", label: "Nashville" },
   { artist: "Redferrin", title: "Title TBD", format: "Single", genre: "Holiday", date: "Date TBD", label: "Nashville" },
   { artist: "Dasha", title: "New holiday release", format: "Coming soon", genre: "Pop / Alternative", label: "Warner Records" },
+  {artist: "Alex Isley", title: "My Favorite Things", format: "Single", genre: "Holiday / R&B", date: "Dec 11, 2026",label: "Warner Records",},
+  {artist: "OTP.C4", title: "Christmas in Compton", format: "Single", genre: "Holiday / R&B", date: "Dec 18, 2026", label: "Warner Records",},
+  {artist: "Boyz II Men", title: "Peace On Earth (I Heard The Bells On Christmas Day) & Wrapped Up With Me",format: "2-pack single", genre: "Holiday / Country", date: "Dec 4, 2026",label: "Nashville",},
 ];
 
 export const dolly = {
